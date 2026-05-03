@@ -1,0 +1,6 @@
+:root { --primary: #6366f1; --bg: #f8fafc; }
+body { font-family: system-ui, sans-serif; background: var(--bg); display: grid; place-items: center; height: 100vh; margin: 0; }
+.app-container { width: 90%; max-width: 400px; text-align: center; background: white; padding: 2rem; border-radius: 1.5rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+input { width: 100%; padding: 12px; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 16px; box-sizing: border-box; }
+button { width: 100%; margin-top: 1rem; padding: 12px; background: var(--primary); color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.result-container { margin-top: 2rem; min-height: 1.5em; font-weight: 600; font-size: 1.2rem; word-break: break-all; }
